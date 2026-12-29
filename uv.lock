@@ -687,11 +687,11 @@ wheels = [
 
 [[package]]
 name = "justmyresource"
-version = "1.1.1"
+version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e8/84/672b419ee79f0e06ac14c6fa0fa99361d206f878cd7250d8b25e6ead2393/justmyresource-1.1.1.tar.gz", hash = "sha256:a0ad236ffbe8b440241da3e6ef2f1e475f6d86dc7a56d7d21a60dff5a697ba41", size = 50645, upload-time = "2026-02-19T14:35:20.519Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/13/0634ecdd682e3d7ebe033b10ec15ed9bdfce98d3bd0f657837444ecebd62/justmyresource-1.2.0.tar.gz", hash = "sha256:d1f3059d89cd0e737ac477da861c47ccf7a4b3fb317164d341aba2f097841311", size = 52273, upload-time = "2026-12-29T12:20:31.988Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dc/2c/c38d9f7075aea9564792ac70a8c02a78d8af24dbc2ca59768b68dd2cbfa9/justmyresource-1.1.1-py3-none-any.whl", hash = "sha256:bba482ef103f4ff5e4227defffc20bfd2190c6fe247172896e73aaff4d181bb9", size = 22008, upload-time = "2026-02-19T14:35:21.469Z" },
+    { url = "https://files.pythonhosted.org/packages/88/73/6f9e501b42d3e0f41bef520ba24bf92e4a13328eaedde35a453cf66c935b/justmyresource-1.2.0-py3-none-any.whl", hash = "sha256:0402a6598195da61138357367e24e441ab760254249c0ae90781625231a06c96", size = 22780, upload-time = "2026-12-29T12:20:30.768Z" },
 ]
 
 [[package]]
